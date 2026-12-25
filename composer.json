@@ -1,0 +1,30 @@
+{
+    "name": "ecommanager/ecom-manager",
+    "description": "Ecom Manager for PHP and Laravel: send COD orders and server-side Meta / TikTok / GA4 events from your own server.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["ecom manager", "bangladesh", "cod", "conversions api", "meta capi", "tiktok events api", "ga4", "laravel"],
+    "homepage": "https://cloud.ecomanager.pro",
+    "require": {
+        "php": ">=7.4",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "ext-curl": "Faster, more reliable HTTP (falls back to PHP streams)."
+    },
+    "autoload": {
+        "files": ["src/EcomManager.php"],
+        "psr-4": {
+            "EcomManager\\Sdk\\Laravel\\": "src/Laravel/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["EcomManager\\Sdk\\Laravel\\EcomManagerServiceProvider"],
+            "aliases": {
+                "EcomManager": "EcomManager\\Sdk\\Laravel\\EcomManager"
+            }
+        }
+    },
+    "minimum-stability": "stable"
+}
